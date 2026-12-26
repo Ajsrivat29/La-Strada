@@ -1,0 +1,27 @@
+{
+  "name": "la-strada-nuova",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "fetch": "node scripts/fetch.mjs",
+    "extract": "node scripts/extract.mjs",
+    "images": "node scripts/images.mjs",
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "serve": "node scripts/serve.mjs",
+    "check:speed": "node scripts/check-speed.mjs"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "cheerio": "^1.2.0",
+    "chrome-launcher": "^1.2.3",
+    "esbuild": "^0.28.2",
+    "lighthouse": "^13.9.1",
+    "playwright": "^1.66.1",
+    "sharp": "^0.35.6"
+  },
+  "dependencies": {
+    "gsap": "^3.15.1",
+    "lenis": "^1.3.32"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "La Strada",
+  "fullName": "La Strada Nuova",
+  "tagline": "Ristorante, gourmet pizza and café in Millburn, NJ",
+  "dietary": "Gluten free and vegan options",
+  "street": "355 Millburn Avenue",
+  "city": "Millburn",
+  "state": "NJ",
+  "zip": "07041",
+  "phone": "973-467-3420",
+  "tel": "+19734673420",
+  "email": "lastrada391@yahoo.com",
+  "signupAction": "",
+  "photoNotes": true,
+  "hours": "Every day, 10:00 am to 10:00 pm",
+  "closed": "Closed Thanksgiving, Christmas and Easter",
+  "order": "https://lastrada.onlineordersnow.com/",
+  "directions": "https://maps.app.goo.gl/hc9R6yXabiE9oK5F8",
+  "mapEmbed": "https://maps.google.com/maps?q=355%20Millburn%20Avenue%2C%20Millburn%2C%20NJ%2007041&t=m&z=15&output=embed&iwloc=near",
+  "instagram": "https://www.instagram.com/lastradamillburn",
+  "facebook": "https://www.facebook.com/lastradamillburn/",
+  "traditionTitle": "A 30 year tradition",
+  "traditionText": "In business now over 30 Years, La Strada presents both a comfortable business ambiance, that is wonderful for lunch, an after-work meeting, or a warm family get-together.",
+  "partyTitle": "Having a party?",
+  "partyLead": "Private rooms and special menus",
+  "partyText": "Catering and banquets are available for all occasions at your place or ours.",
+  "quotes": [
+    "Great family restaurant, plenty of inside and outside seating. Great customer service.",
+    "What can I say, La Strada is my #1 pizza place. Always. If I need or want pizza, I'm coming here.",
+    "This spot is low key and authentic. The food is tasty, the service is good, and the portions are great for the price."
+  ]
+}

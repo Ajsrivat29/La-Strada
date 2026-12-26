@@ -1,0 +1,717 @@
+{
+  "id": "dinner",
+  "title": "Dinner Menu",
+  "intro": "Gluten free and vegan options available.",
+  "pdf": "lastrada_dinner_menu.pdf",
+  "sections": [
+    {
+      "title": "Antipasti",
+      "blocks": [
+        {
+          "t": "h",
+          "text": "Freddo"
+        },
+        {
+          "t": "item",
+          "name": "Mozzarella Calabrese",
+          "price": "$10.95 / $13.95",
+          "desc": "Fresh mozzarella, prosciutto, olives, sundried tomato.",
+          "photo": "LaStradaRestaurant_Calabrese1"
+        },
+        {
+          "t": "item",
+          "name": "Insalata Capricciosa",
+          "price": "$10.95 / $13.95",
+          "desc": "Marinated eggplant, zucchini, tomatoes, hearts of palm & artichoke hearts, fresh basil & extra virgin olive oil.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Antipasti La Strada",
+          "price": "$10.95 / $13.95",
+          "desc": "Assorted cured meats & cheeses with roasted peppers, artichokes, sundried tomatoes and olives.",
+          "photo": "LaStradaRestaurant_AntipastaALaStrada1-1"
+        },
+        {
+          "t": "item",
+          "name": "La Strada Salad",
+          "price": "$10.95 / $13.95",
+          "desc": "Mixed greens served with fresh garden vegetables and shaved Parmigiano cheese.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Insalata Trecolore",
+          "price": "$10.95 / $13.95",
+          "desc": "Arugula, radicchio & endive with a light dressing.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Insalata di Cesare",
+          "price": "$8.95 / $10.95",
+          "desc": "Classic Caesar dressing, with crisp Romaine, croutons & grated cheese.",
+          "photo": "LaStradaRestaurant_CesarSalad1"
+        },
+        {
+          "t": "item",
+          "name": "Insalata Della Casa",
+          "price": "$7.95 / $9.95",
+          "desc": "Lettuce, carrots, tomatoes, cucumbers & red onions.",
+          "photo": "LaStradaRestaurant_GardenSalad1"
+        },
+        {
+          "t": "item",
+          "name": "Lexy Salad",
+          "price": "$12.95",
+          "desc": "Oranges, strawberries, goat cheese and pecans, over mixed greens, with citrus dressing on the side.",
+          "photo": "LaStradaRestaurant_InsalataLaStrada1"
+        },
+        {
+          "t": "note",
+          "text": "For all salads: add chicken $4, add shrimp $5"
+        },
+        {
+          "t": "h",
+          "text": "Caldo"
+        },
+        {
+          "t": "item",
+          "name": "Calamari Fritti",
+          "price": "$13.95",
+          "desc": "Golden fried & served with hot or mild marinara.",
+          "photo": "LaStradaRestaurant_CalamariFritti1"
+        },
+        {
+          "t": "item",
+          "name": "Mozzarella en Carrozza",
+          "price": "$9.95",
+          "desc": "Breaded fresh mozzarella dipped in egg, sautéed & served with tomato sauce.",
+          "photo": "LaStradaRestaurant_MozzarellaEnCarroza1"
+        },
+        {
+          "t": "item",
+          "name": "Grilled Portobello Mushrooms",
+          "price": "$11.95",
+          "desc": "Sautéed spinach in a roasted garlic & parmesan cheese sauce.",
+          "photo": "LaStradaRestaurant_GrilledPortobelloMushrooms1"
+        },
+        {
+          "t": "item",
+          "name": "Eggplant Rollantine",
+          "price": "$9.95",
+          "desc": "Egg dipped & sautéed filled with ricotta, mozzarella & parmigiano.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Mussels Possillipo",
+          "price": "$13.95",
+          "desc": "Sautéed in garlic, basil, tomatoes, white wine & cayenne.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Zuppa di Vongole",
+          "price": "$13.95",
+          "desc": "Baby clams in a fresh garlic & basil broth.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Scampi Rialto",
+          "price": "$12.95",
+          "desc": "Pan seared shrimp wrapped in prosciutto, melted mozzarella & baked.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Rice Balls",
+          "price": "$9.95",
+          "desc": "",
+          "photo": "LaStradaRestaurant_RiceBalls1"
+        }
+      ],
+      "id": "antipasti"
+    },
+    {
+      "title": "Zuppe",
+      "blocks": [
+        {
+          "t": "item",
+          "name": "Tortellini in Brodo",
+          "price": "$6.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Spinach Stracciatella",
+          "price": "$6.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Zuppe del Giorno",
+          "price": "$5.95",
+          "desc": "",
+          "photo": null
+        }
+      ],
+      "id": "zuppe"
+    },
+    {
+      "title": "Piatti di Famiglia",
+      "blocks": [
+        {
+          "t": "item",
+          "name": "Pan Roasted Potatoes",
+          "price": "$7.95",
+          "desc": "With hot peppers & anchovies.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Spinach al Burro",
+          "price": "$6.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Steamed Sweet Broccoli",
+          "price": "$6.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Broccoli Rabe",
+          "price": "$11.95",
+          "desc": "In garlic and olive oil.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Stewed Domestic & Wild Mushrooms",
+          "price": "$8.95",
+          "desc": "In madeira wine.",
+          "photo": null
+        }
+      ],
+      "id": "piatti-di-famiglia"
+    },
+    {
+      "title": "Piatti Casarecci",
+      "blocks": [
+        {
+          "t": "item",
+          "name": "Penne alla Vodka",
+          "price": "$18.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Capellini Primavera",
+          "price": "$18.95",
+          "desc": "Sautéed garden vegetables in a fresh tomato & basil sauce.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Capellini Puttanesca",
+          "price": "$18.95",
+          "desc": "Sautéed with capers, olives & anchovies, diced tomatoes & white wine.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Penne Arrabbiata",
+          "price": "$18.95",
+          "desc": "In a spicy tomato cream sauce.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Penne Amatriciana",
+          "price": "$19.95",
+          "desc": "Sautéed prosciutto & onions, fresh basil & Italian plum tomatoes.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Tortellini dei Medici",
+          "price": "$19.95",
+          "desc": "Prosciutto, mushrooms & peas in a tomato cream sauce.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Tortellini Quattro Formaggio",
+          "price": "$19.95",
+          "desc": "Pasta rings with mozzarella, romano, parmigiano & gorgonzola cheese.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Gnocchi Bolognese",
+          "price": "$19.95",
+          "desc": "Potato pasta with traditional meat sauce.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Gnocchi Piemontesi",
+          "price": "$17.95",
+          "desc": "Sautéed in basil pesto with pine nuts & parmigiano.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Cavatelli e Broccoli",
+          "price": "$17.95",
+          "desc": "Sautéed in garlic & olive oil.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Linguine alle Vongole (red or white)",
+          "price": "$23.95",
+          "desc": "Prepared with manila clams, garlic, basil & wine.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Fettuccine Carbonara",
+          "price": "$22.95",
+          "desc": "Imported pancetta, sweet onions & pecorino romano in a cream sauce.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Fettuccine Carrettiera",
+          "price": "$19.95",
+          "desc": "With olives, artichokes, sundried tomatoes & hot cherry peppers, garlic basil & olive oil.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Pappardelle Tre Funghi",
+          "price": "$19.95",
+          "desc": "Wide noodle pasta with shiitake, portobello & brandywine mushrooms in a veal demi glace.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Pappardelle con Broccoli Rabe & Sausage",
+          "price": "$20.95",
+          "desc": "With wild mushrooms, garlic & virgin olive oil.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Rigatoni Palermo",
+          "price": "$18.95",
+          "desc": "Eggplant, ricotta, fresh mozzarella in a pink sauce.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Rigatoni alla Vodka",
+          "price": "$18.95",
+          "desc": "Sautéed in tomato cream sauce. With chicken or shrimp $16.95.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Spicy Rigatoni",
+          "price": "$25.95",
+          "desc": "Sautéed in a tomato cream sauce, ground sausage, fresh burrata cheese",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Spinach Fettuccine al Gorgonzola",
+          "price": "$18.95",
+          "desc": "Fresh spinach pasta in a zesty cream sauce with gorgonzola cheese & sundried tomatoes.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Salmon Viennese over Spinach Fettuccine",
+          "price": "$23.95",
+          "desc": "Strips of salmon sautéed in a tomato-basil cream sauce with portobello mushrooms.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Whole Wheat Linguine alla Verdura",
+          "price": "$19.95",
+          "desc": "With fresh tomatoes, zucchini & eggplant in a fresh pomodoro sauce.",
+          "photo": "WholeWheatLinguiniVerdura"
+        },
+        {
+          "t": "note",
+          "text": "For all pasta: add chicken $2.95, add shrimp $3.90"
+        }
+      ],
+      "id": "piatti-casarecci"
+    },
+    {
+      "title": "Traditional",
+      "blocks": [
+        {
+          "t": "item",
+          "name": "Lasagna con Carne",
+          "price": "$20.95",
+          "desc": "Homemade with ricotta, mozzarella, ground beef, plum tomatoes & spices.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Eggplant Rollantine",
+          "price": "$20.95",
+          "desc": "Egg dipped & sautéed, filled with ricotta, mozzarella & parmigiano.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Manicotti",
+          "price": "$18.95",
+          "desc": "Rolled pasta filled with ricotta in tomato sauce.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Baked Ravioli",
+          "price": "$18.95",
+          "desc": "Cheese filled in marinara sauce & mozzarella.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Linguine Marinara",
+          "price": "$18.95",
+          "desc": "With Meatballs or Sausage.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Side of Meatballs or Sausage",
+          "price": "$7.95",
+          "desc": "",
+          "photo": null
+        }
+      ],
+      "id": "traditional"
+    },
+    {
+      "title": "Pollo",
+      "blocks": [
+        {
+          "t": "item",
+          "name": "Francese",
+          "price": "$21.95",
+          "desc": "Dipped in egg & sautéed in butter, white wine & lemon.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Marsala",
+          "price": "$21.95",
+          "desc": "Sautéed with mixed mushrooms in a marsala wine demi-glace.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Cacciatore",
+          "price": "$21.95",
+          "desc": "Tender pieces stewed in onions, peppers, mushrooms, tomatoes and olives.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Cardinale",
+          "price": "$21.95",
+          "desc": "Sautéed breast with prosciutto, roasted peppers and mozzarella, madeira wine demi glace.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Scarpariello",
+          "price": "$21.95",
+          "desc": "Tender pieces with garlic, oregano, mushroom.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Alla Parmigiano",
+          "price": "$21.95",
+          "desc": "Breaded, fried and baked in marinara, mozzarella & imported parmigiano cheese.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Chicken Murphy",
+          "price": "$21.95",
+          "desc": "Boneless chicken breast, sautéed with potatoes, sausages, peppers & onions in a light white wine sauce.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Chicken Giambotta",
+          "price": "$21.95",
+          "desc": "Boneless chicken breast, sautéed with green peppers, onions & hot cherry peppers, in a brown sauce.",
+          "photo": null
+        }
+      ],
+      "id": "pollo"
+    },
+    {
+      "title": "Pesce",
+      "blocks": [
+        {
+          "t": "item",
+          "name": "Tilapia Livornese",
+          "price": "$23.95",
+          "desc": "Sautéed with onions, capers, olives, fresh tomatoes & basil.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Sole Francese",
+          "price": "$24.95",
+          "desc": "Dipped in egg, sautéed in butter, white wine and lemon.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Salmon Fiorenza",
+          "price": "$23.95",
+          "desc": "Grilled & served over spinach with roasted mushrooms, lemon & white wine.",
+          "photo": "SalmonFiorenza"
+        },
+        {
+          "t": "item",
+          "name": "Shrimp Scampi alla Strada",
+          "price": "$23.95",
+          "desc": "Sautéed in garlic & fresh herbs with white wine & lemon.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Zuppe di Pesce",
+          "price": "$29.95",
+          "desc": "Shrimp, calamari, clams & mussels in a fresh tomato and basil herb sauce.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Gamberi La Strada",
+          "price": "$24.95",
+          "desc": "Sautéed jumbo shrimp in a tomato cream sauce, served over fettuccine.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Shrimp Marinara or Fra Diavolo",
+          "price": "$23.95",
+          "desc": "Spicy or sweet Italian plum tomato sauce, served over linguine.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Tilapia Oreganata",
+          "price": "$23.95",
+          "desc": "Baked with seasoned bread crumbs, over steamed spinach with lemon wine sauce.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Almond Crusted Branzino",
+          "price": "$29.95",
+          "desc": "Pan seared almond crusted branzino fillet served over spinach in a white wine sauce",
+          "photo": null
+        }
+      ],
+      "id": "pesce"
+    },
+    {
+      "title": "Vitello",
+      "blocks": [
+        {
+          "t": "item",
+          "name": "Saltimbocca alla Romana",
+          "price": "$22.95",
+          "desc": "Scallopine sautéed with prosciutto, spinach, mozzarella in mushroom sauce.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Ai Porcini",
+          "price": "$22.95",
+          "desc": "With pancetta, zucchini, porcini mushrooms and sage in a madeira wine sauce.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Affumicato Madeira",
+          "price": "$22.95",
+          "desc": "Nature scallopine with basil, sundried tomatoes, smoked mozzarella & white wine.",
+          "photo": "VealAffumicatoMadeira"
+        },
+        {
+          "t": "item",
+          "name": "Parmigiano",
+          "price": "$22.95",
+          "desc": "Breaded fried & baked in marinara, mozzarella & imported parmigiano cheese.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Veal alla Strada",
+          "price": "$22.95",
+          "desc": "Veal scallopini with sautéed spinach, artichoke hearts, roasted tomatoes in a Madeira wine sauce.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Veal Portofino",
+          "price": "$22.95",
+          "desc": "Scallopini of veal, sautéed with portobello mushrooms, roasted red peppers and spinach in port wine demi glace.",
+          "photo": null
+        }
+      ],
+      "id": "vitello"
+    },
+    {
+      "title": "Gluten Free",
+      "blocks": [
+        {
+          "t": "item",
+          "name": "Penne Vodka or Marinara",
+          "price": "$17.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Kids Penne Vodka or Marinara",
+          "price": "$10.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Gluten-Free Pizza",
+          "price": "$13.95",
+          "desc": "",
+          "photo": null
+        }
+      ],
+      "id": "gluten-free"
+    },
+    {
+      "title": "Bambino",
+      "blocks": [
+        {
+          "t": "note",
+          "text": "For Kids 12 and Under"
+        },
+        {
+          "t": "item",
+          "name": "Ravioli",
+          "price": "$9.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Baked Ziti",
+          "price": "$9.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Tortellini with Cheese",
+          "price": "$9.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Linguine with Meatballs",
+          "price": "$9.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Ziti with Broccoli & Chicken",
+          "price": "$9.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Ravioli & \"Shirley Temple Vodka Sauce\"",
+          "price": "$9.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Chicken Parmigiano with Pasta",
+          "price": "$9.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Breaded Chicken Tenders & Marinara Sauce",
+          "price": "$9.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Personal Pizza with One Topping",
+          "price": "$9.95",
+          "desc": "",
+          "photo": null
+        }
+      ],
+      "id": "bambino"
+    },
+    {
+      "title": "Sides",
+      "blocks": [
+        {
+          "t": "item",
+          "name": "French Fries",
+          "price": "$4.00",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Mozzarella Sticks",
+          "price": "$6.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Side of Meatballs or Sausage",
+          "price": "$7.95",
+          "desc": "",
+          "photo": null
+        }
+      ],
+      "id": "sides"
+    }
+  ]
+}

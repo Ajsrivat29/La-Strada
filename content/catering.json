@@ -1,0 +1,469 @@
+{
+  "id": "catering",
+  "title": "Catering Services",
+  "intro": null,
+  "pdf": "lastrada_catering_menu.pdf",
+  "sections": [
+    {
+      "title": "Chicken",
+      "blocks": [
+        {
+          "t": "note",
+          "text": "Small: Serves 8 – 10 People / Large: Serves 15 – 18 People"
+        },
+        {
+          "t": "item",
+          "name": "Chicken alla Parmigiana",
+          "price": "$60 / $120",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Chicken Francese",
+          "price": "$65 / $130",
+          "desc": "Dipped in egg & sautéed in butter, with lemon white wine sauce.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Chicken Cacciatore",
+          "price": "$70 / $140",
+          "desc": "(Boneless or on the bone) stewed with onions, peppers, mushrooms, tomato and olives.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Chicken Villa Deleste",
+          "price": "$70 / $140",
+          "desc": "In a light brown sauce with artichokes, roasted peppers & shiitake mushrooms.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Chicken Marsala",
+          "price": "$70 / $140",
+          "desc": "Sautéed with mixed mushrooms in a marsala wine demi glace.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Chicken Murphy",
+          "price": "$70 / $140",
+          "desc": "Sautéed with potatoes, sausage, peppers, onions in a light wine sauce.",
+          "photo": null
+        }
+      ],
+      "id": "chicken"
+    },
+    {
+      "title": "Veal",
+      "blocks": [
+        {
+          "t": "note",
+          "text": "Small: Serves 8 – 10 People / Large: Serves 15 – 18 People"
+        },
+        {
+          "t": "item",
+          "name": "Veal alla Parmigiano",
+          "price": "$80 / $150",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Veal Francese",
+          "price": "$80 / $150",
+          "desc": "Dipped in egg & sautéed in butter, with lemon white wine sauce.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Veal Della Casa",
+          "price": "$80 / $150",
+          "desc": "Shiitake mushrooms, smoked mozzarella and prosciutto over steamed spinach in a white wine sauce.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Veal Portobello",
+          "price": "$80 / $150",
+          "desc": "",
+          "photo": null
+        }
+      ],
+      "id": "veal"
+    },
+    {
+      "title": "Seafood",
+      "blocks": [
+        {
+          "t": "note",
+          "text": "Small: Serves 8 – 10 People / Large: Serves 15 – 18 People"
+        },
+        {
+          "t": "note",
+          "text": "And of Course, We Can Do Any Other Kind of Fish on Premises"
+        },
+        {
+          "t": "item",
+          "name": "Grilled Salmon",
+          "price": "$80 / $150",
+          "desc": "Over sautéed or steamed vegetables.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Salmon Fiorenza",
+          "price": "$80 / $150",
+          "desc": "Grilled and served over spinach, with roasted mushrooms in a lemon wine sauce.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Tilapia Livornese",
+          "price": "$75 / $145",
+          "desc": "Sautéed with onions, capers, olives, fresh tomatoes & basil.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Blackened or Bronzed Tilapia",
+          "price": "$75 / $145",
+          "desc": "Served over steamed or sautéed vegetables",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Sole or Flounder Francese",
+          "price": "$75 / $145",
+          "desc": "Dipped in egg & sautéed in butter, with lemon white wine sauce.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Zuppa di Pesce",
+          "price": "$80 / $150",
+          "desc": "Shrimp, calamari, clams & mussels in fra diavolo, marinara or white wine sauce.",
+          "photo": null
+        }
+      ],
+      "id": "seafood"
+    },
+    {
+      "title": "Appetizers",
+      "blocks": [
+        {
+          "t": "note",
+          "text": "Small: Serves 8 – 10 People / Large: Serves 15 – 18 People"
+        },
+        {
+          "t": "item",
+          "name": "Mozzarella Caprese",
+          "price": "$60 / $90",
+          "desc": "Fresh homemade mozzarella with tomatoes, basil and extra virgin olive oil",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Antipasto Platter",
+          "price": "$70 / $90",
+          "desc": "Our own assortment of cold cut cheeses & fresh vegetables.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Bruschetta Platter",
+          "price": "$70",
+          "desc": "(One Size Only)",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Calamari Fritto",
+          "price": "$80 / $105",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Mussels Possillipo",
+          "price": "$80 / $105",
+          "desc": "In marinara or white wine sauce.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Shrimp Cocktail",
+          "price": "$80 / $105",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Eggplant Rolletini",
+          "price": "$65 / $95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Mix Fritto Platter",
+          "price": "$70 / $105",
+          "desc": "fried zucchini, mozzarella in carrozza & fried calamari.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Clams Oreganata",
+          "price": "$95",
+          "desc": "(One Size Only)",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Zuppa di Clams",
+          "price": "$85 / $105",
+          "desc": "In marinara or white wine sauce.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Wings",
+          "price": "$60 / $125",
+          "desc": "(Hot or mild) Small (50 pieces) • Large (100 Pieces)",
+          "photo": null
+        }
+      ],
+      "id": "appetizers"
+    },
+    {
+      "title": "Salads",
+      "blocks": [
+        {
+          "t": "note",
+          "text": "Small: Serves 8 – 10 People / Large: Serves 15 – 18 People"
+        },
+        {
+          "t": "note",
+          "text": "Add chicken / grilled Veggies: small $15 large $30"
+        },
+        {
+          "t": "note",
+          "text": "Add Shrimp: small $20 large $40"
+        },
+        {
+          "t": "item",
+          "name": "Mixed Green Salad",
+          "price": "$45 / $65",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Arugula Salad",
+          "price": "$55 / $75",
+          "desc": "With grilled portobello mushrooms, fresh mozzarella & roasted peppers.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Caesar Salad",
+          "price": "$45 / $65",
+          "desc": "(With grilled chicken add $5 per tray).",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Lexy Salad",
+          "price": "$55 / $55",
+          "desc": "Mixed greens, oranges, strawberries, goat cheese with citrus dressing on the side.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Prosciutto Salad",
+          "price": "$55 / $55",
+          "desc": "Baby arugula, strawberries, shaved Parmigiano and imported prosciutto di Parma.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Italian/Greek Salad",
+          "price": "$55 / $75",
+          "desc": "Romaine lettuce, cherry tomatoes, Kalamata olives and almonds with goat cheese.",
+          "photo": null
+        }
+      ],
+      "id": "salads"
+    },
+    {
+      "title": "Pasta",
+      "blocks": [
+        {
+          "t": "note",
+          "text": "Small: Serves 8 – 10 People / Large: Serves 15 – 18 People"
+        },
+        {
+          "t": "note",
+          "text": "Add chicken / grilled Veggies: small $20 large $30"
+        },
+        {
+          "t": "note",
+          "text": "Add Shrimp: small $20 large $40"
+        },
+        {
+          "t": "item",
+          "name": "Baked Ziti, Stuffed Shells & Manicotti",
+          "price": "$50 / $110",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Fusilli con Filetto di Pomodoro",
+          "price": "$55 / $110",
+          "desc": "San Marzano tomatoes, basil & garlic.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Homemade Meat or Vegetable Lasagna",
+          "price": "$65 / $120",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Rigatoni Palermo",
+          "price": "$60 / $110",
+          "desc": "Ricotta, eggplant, fresh mozzarella & a touch of cream.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Tortellini Carbonara",
+          "price": "$65 / $120",
+          "desc": "Homemade cheese tortellini in a cream sauce with imported pancetta, sweet onions & pecorino romano.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Cavatelli with Broccoli",
+          "price": "$55 / $110",
+          "desc": "(With chicken add $5 per tray).",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Penne Primavera",
+          "price": "$55 / $110",
+          "desc": "Garden vegetables sautéed in a plum tomato sauce, with a touch of cream. (available in whole wheat also)",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Tortellini La Strada",
+          "price": "$65 / $120",
+          "desc": "Homemade cheese tortellini served in our signature pink sauce with basil.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Gnocchi Bolognese",
+          "price": "$65 / $120",
+          "desc": "Potato pasta served with traditional meat sauce.",
+          "photo": null
+        }
+      ],
+      "id": "pasta"
+    },
+    {
+      "title": "Side Dishes",
+      "blocks": [
+        {
+          "t": "note",
+          "text": "Small: Serves 8 – 10 People / Large: Serves 15 – 18 People"
+        },
+        {
+          "t": "item",
+          "name": "Sausage & Peppers",
+          "price": "$60 / $90",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Homemade Meatballs",
+          "price": "$60 / $90",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Eggplant alla Parmigiana",
+          "price": "$60 / $90",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Broccoli Rabe & Sausage",
+          "price": "$65 / $105",
+          "desc": "Ricotta, eggplant, fresh mozzarella & a touch of cream.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Broccoli, Spinach or Escarole",
+          "price": "$55",
+          "desc": "Steamed or sautéed. (One Size Only)",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Red Roasted Potatoes",
+          "price": "$55",
+          "desc": "(One size only)",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Sautéed Vegetable Medley",
+          "price": "$55",
+          "desc": "(One Size Only)",
+          "photo": null
+        }
+      ],
+      "id": "side-dishes"
+    },
+    {
+      "title": "Sandwiches",
+      "blocks": [
+        {
+          "t": "note",
+          "text": "Small: Serves 8 – 10 People / Large: Serves 15 – 18 People"
+        },
+        {
+          "t": "note",
+          "text": "3 or 6 Foot Subs Available on Premises"
+        },
+        {
+          "t": "item",
+          "name": "Mixed Homemade Focaccia Platter",
+          "price": "$75 / $110",
+          "desc": "Grilled chicken, grilled vegetables, smoked turkey, prosciutto & portobello pesto.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Mixed Wraps Platter",
+          "price": "$75 / $110",
+          "desc": "Grilled chicken, chicken caesar, buffalo chicken, turkey, tuna & Italian cold cuts.",
+          "photo": null
+        }
+      ],
+      "id": "sandwiches"
+    }
+  ]
+}

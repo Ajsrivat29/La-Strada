@@ -1,0 +1,122 @@
+{
+  "title": "Daily specials",
+  "sections": [
+    {
+      "id": "dinner",
+      "title": "Dinner specials",
+      "items": [
+        {
+          "name": "Soups",
+          "price": "$5.95",
+          "desc": "Chicken Vegetable or Pasta Fagioli"
+        },
+        {
+          "name": "Seafood salad",
+          "price": "$18.95",
+          "desc": "Shrimp, calamari, octopus, roasted red peppers, & kalamata olives mixed in a lemon, olive oil and vinegar blend."
+        },
+        {
+          "name": "Prosciutto e Melon",
+          "price": "$17.95",
+          "desc": "Millburn Salad: mixed greens, endive, radicchio, avocado, mango, pan seared pineapple, walnuts & goat cheese with citrus dressing."
+        },
+        {
+          "name": "Melissa Salad",
+          "price": "$17.95",
+          "desc": "Mixed Green, Apple, Strawberry, mango, bocconcini mozzarella & toasted almonds with our homemade strawberry vinaigrette dressing on the side."
+        },
+        {
+          "name": "Fettuccine al pesto pistachio",
+          "price": "$32.95",
+          "desc": "In a creamy basil pesto, touch of pistachio flavor with cherry tomatoes, burrata with grilled Shrimp."
+        },
+        {
+          "name": "Shrimp risotto alla Pomodoro",
+          "price": "$38.95",
+          "desc": "Grilled shrimp served with Mussels & Clams over risotto in a Fresh Pomodoro Sauce."
+        },
+        {
+          "name": "Monkfish alla picatta",
+          "price": "$38.95",
+          "desc": "Fresh monkfish with capers, cherry tomatoes, & spinach over a white wine sauce with Mixed Veggies."
+        },
+        {
+          "name": "Pork chop Giambotta",
+          "price": "$38.95",
+          "desc": "Peppers, onions, hot cherry peppers & sausage over a brown sauce."
+        },
+        {
+          "name": "Stuffed Salmon",
+          "price": "$38.95",
+          "desc": "Pan seared salmon stuffed with crab meat in a white wine sauce. With veggies, homemade mashed potatoes."
+        },
+        {
+          "name": "NY Strip Steak 12 oz",
+          "price": "$41.95",
+          "desc": "Grassfed ribeye steak with a butter, herb sauce served with sautéed spinach, roasted potatoes."
+        }
+      ]
+    },
+    {
+      "id": "lunch",
+      "title": "Lunch specials",
+      "items": [
+        {
+          "name": "Soups",
+          "price": "$5.95",
+          "desc": "Chicken vegetable or Pasta Fagioli"
+        },
+        {
+          "name": "Avocado Salad With Grilled Chicken",
+          "price": "$15.95",
+          "desc": "Arugula, Avocado, Roasted pepper, Tomato, Kalamata Olives, Artichokes, feta cheese with Balsamic Dressing."
+        },
+        {
+          "name": "Mango Salad with shrimp",
+          "price": "$15.95",
+          "desc": "Mixed Green, Mango, Strawberry, Bocconcini Mozzarella & Toasted Almonds with Citrus dressing on the side."
+        },
+        {
+          "name": "Melissa Salad grilled shrimp",
+          "price": "$15.95",
+          "desc": "Mixed Green, Apple, Strawberry, mango, bocconcini mozzarella & toasted almonds with our homemade strawberry vinaigrette dressing on the side."
+        },
+        {
+          "name": "Fettuccine alla Porcini with Shrimp",
+          "price": "$16.95",
+          "desc": "With mushrooms, cherry tomatoes, shaved parm cheese in a garlic & olive oil."
+        },
+        {
+          "name": "Gnocchi alla Pomodoro with grilled chicken",
+          "price": "$16.95",
+          "desc": "Fresh tomato, and basil with a pomodoro sauce, mozzarella."
+        },
+        {
+          "name": "Chicken Sorrentino",
+          "price": "$16.95",
+          "desc": "Chicken breast Sautéed with Mushroom, Spinach Fresh Tomato Sauce & topped with Melted Fresh Mozzarella."
+        },
+        {
+          "name": "Chicken Marsala",
+          "price": "$16.95",
+          "desc": "Chicken Breast Sautéed with Mixed Mushrooms Marsala Wine Demi-Glace Sauce."
+        },
+        {
+          "name": "Wrap Sorrento",
+          "price": "$12.95",
+          "desc": "Grilled Chicken, Arugula, Portobello Mushroom & Fresh Mozzarella with Balsamic Dressing."
+        },
+        {
+          "name": "Wrap Napolitano",
+          "price": "$12.95",
+          "desc": "Grilled Chicken, Iceberg Lettuce, Avocado & Fresh Mozzarella with Balsamic Dressing."
+        },
+        {
+          "name": "Wrap Palermo",
+          "price": "$12.95",
+          "desc": "Pan Seared Sausage, Sautéed Onion, Green Peppers & Sautéed mushroom."
+        }
+      ]
+    }
+  ]
+}

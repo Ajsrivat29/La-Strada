@@ -1,0 +1,594 @@
+{
+  "id": "lunch",
+  "title": "Lunch Menu",
+  "intro": null,
+  "pdf": "LunchMenu.pdf",
+  "sections": [
+    {
+      "title": "Appetizers",
+      "blocks": [
+        {
+          "t": "item",
+          "name": "Tomato Bruschetta",
+          "price": "$10.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Fried Calamari",
+          "price": "$12.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Grilled Portobello Mushrooms",
+          "price": "$11.95",
+          "desc": "Over spinach and roasted garlic cream sauce.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Rice Balls",
+          "price": "$6.95",
+          "desc": "Serving of 2",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Mozzarella in Carrozza",
+          "price": "$7.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Chicken Fingers",
+          "price": "$8.95",
+          "desc": "With French Fries",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Chicken Wings",
+          "price": "$9.95",
+          "desc": "10 Pieces. Hot or Mild",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Mussels Possillipo",
+          "price": "$12.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Eggplant Rollatini",
+          "price": "$9.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Zuppa di Vongole",
+          "price": "$12.95",
+          "desc": "Baby clams in a fresh garlic and basil broth.",
+          "photo": "ZuppeDeVongoliApp"
+        },
+        {
+          "t": "item",
+          "name": "Mozzarella Sticks",
+          "price": "$6.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Scampi Rialto",
+          "price": "$10.95",
+          "desc": "Pan seared shrimp wrapped in prosciutto with melted mozzarella in lemon white wine sauce",
+          "photo": null
+        }
+      ],
+      "id": "appetizers"
+    },
+    {
+      "title": "Salads",
+      "blocks": [
+        {
+          "t": "item",
+          "name": "Garden Salad",
+          "price": "$7.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Insalata di Cesare",
+          "price": "$8.95",
+          "desc": "Classic Caesar dressing, with crisp Romaine, croutons & grated cheese. - with chicken Add $3.00.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Chef Salad",
+          "price": "$10.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Tuna Platter",
+          "price": "$10.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "La Strada Salad",
+          "price": "$10.95",
+          "desc": "Romaine lettuce served with fresh garden vegetables and shaved Parmigiano.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Insalata Trecolore",
+          "price": "$10.95",
+          "desc": "Arugula, radicchio & endive with a light dressing. - with Grilled Vegetables Add $3.00.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Lexy Salad",
+          "price": "$10.95",
+          "desc": "Oranges, strawberries, goat cheese and pecans, over mixed greens, with citrus dressing on the side.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Antipasti La Strada",
+          "price": "$10.95",
+          "desc": "Assorted cured meats & cheeses with roasted peppers, artichokes, sundried tomatoes and olives.",
+          "photo": "AntipastoALaStrada"
+        },
+        {
+          "t": "item",
+          "name": "Mozzarella Caprese",
+          "price": "$11.95",
+          "desc": "Fresh mozzarella, prosciutto, olives and sundried tomato.",
+          "photo": "MozzarellaCalabrese"
+        },
+        {
+          "t": "item",
+          "name": "Greek Salad",
+          "price": "$10.95",
+          "desc": "",
+          "photo": null
+        }
+      ],
+      "id": "salads"
+    },
+    {
+      "title": "Homemade Focaccia Sandwiches",
+      "blocks": [
+        {
+          "t": "note",
+          "text": "All are served with arugula, roasted peppers, fresh mozzarella and our homemade chips."
+        },
+        {
+          "t": "item",
+          "name": "Grilled Chicken",
+          "price": "$10.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Grilled Vegetables",
+          "price": "$10.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Prosciutto",
+          "price": "$10.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Portobello Pesto",
+          "price": "$10.95",
+          "desc": "",
+          "photo": null
+        }
+      ],
+      "id": "homemade-focaccia-sandwiches"
+    },
+    {
+      "title": "Wraps",
+      "blocks": [
+        {
+          "t": "note",
+          "text": "All are served with our homemade chips."
+        },
+        {
+          "t": "item",
+          "name": "Grilled Chicken Wrap",
+          "price": "$10.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Chicken Caesar Wrap",
+          "price": "$10.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Buffalo Chicken Wrap",
+          "price": "$10.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Tuna Wrap",
+          "price": "$10.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Wrap Della Casa",
+          "price": "$10.95",
+          "desc": "Blackened chicken and broccoli rabe.",
+          "photo": null
+        }
+      ],
+      "id": "wraps"
+    },
+    {
+      "title": "Burgers",
+      "blocks": [
+        {
+          "t": "note",
+          "text": "All are served with lettuce, tomatoes and french fries."
+        },
+        {
+          "t": "item",
+          "name": "Cheeseburger",
+          "price": "$12.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Hamburger",
+          "price": "$11.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Bacon Cheeseburger",
+          "price": "$13.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "La Strada Burger",
+          "price": "$12.95",
+          "desc": "With sautéed mushrooms and onions topped with mozzarella cheese.",
+          "photo": null
+        }
+      ],
+      "id": "burgers"
+    },
+    {
+      "title": "Cold Subs",
+      "blocks": [
+        {
+          "t": "note",
+          "text": "All are served with lettuce, tomatoes, onions, oil, vinegar and our homemade chips."
+        },
+        {
+          "t": "item",
+          "name": "Ham, Salami & Provolone",
+          "price": "$10.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Turkey",
+          "price": "$10.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Tuna",
+          "price": "$10.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Prosciutto, Fresh Mozzarella and Roasted Peppers",
+          "price": "$11.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Italian Tuna",
+          "price": "$10.95",
+          "desc": "Tuna fish, tomatoes and provolone toasted.",
+          "photo": null
+        }
+      ],
+      "id": "cold-subs"
+    },
+    {
+      "title": "Hot Sandwiches",
+      "blocks": [
+        {
+          "t": "note",
+          "text": "All are served with our homemade chips."
+        },
+        {
+          "t": "item",
+          "name": "Meatball Parmigiana",
+          "price": "$10.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Chicken Parmigiana",
+          "price": "$10.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Eggplant Parmigiana",
+          "price": "$10.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Veal Parmigiana",
+          "price": "$11.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Cheese Steak",
+          "price": "$11.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Sausage, Peppers & Onions",
+          "price": "$11.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Italian Hot Dog",
+          "price": "$10.95",
+          "desc": "With peppers, onions, potatoes, sauce or mustard.",
+          "photo": null
+        }
+      ],
+      "id": "hot-sandwiches"
+    },
+    {
+      "title": "Piatti Casarecci",
+      "blocks": [
+        {
+          "t": "item",
+          "name": "Rigatoni Palermo",
+          "price": "$15.95",
+          "desc": "Eggplant, ricotta, fresh mozzarella in a pink sauce.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Fusilli con Filetto di Pomodoro",
+          "price": "$13.95",
+          "desc": "San Marzano tomato, garlic & fresh basil.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Capellini Primavera",
+          "price": "$15.95",
+          "desc": "Angel hair pasta with sautéed garden vegetables.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Linguine Matrigiana",
+          "price": "$15.95",
+          "desc": "Prosciutto, tomato & a touch of cream.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Cavatelli con Broccoli e Pollo",
+          "price": "$15.95",
+          "desc": "Sautéed with garlic, broccoli & chicken.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Linguine a la Carbonara",
+          "price": "$15.95",
+          "desc": "Pancetta, parmesan & cream.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Gnocchi Quattro Formaggio",
+          "price": "$15.95",
+          "desc": "Potato pasta served in a creamy four cheese sauce of mascarpone, parmesan, romano & fresh mozzarella.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Gnocchi Bolognese",
+          "price": "$15.95",
+          "desc": "Potato pasta with traditional meat sauce.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Tortellini a la Strada",
+          "price": "$15.95",
+          "desc": "Cheese filled pasta in a pink cream sauce with fresh basil.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Spinach Fettuccine al Gorgonzola",
+          "price": "$15.95",
+          "desc": "Fresh spinach pasta in a zesty cream sauce with gorgonzola cheese & sundried tomatoes.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Fettuccine Alfredo",
+          "price": "$15.95",
+          "desc": "Fettuccine served in a white cream sauce.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Ravioli a la Vodka",
+          "price": "$15.95",
+          "desc": "Vodka, cream, fresh basil and a touch of tomato.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Chicken Parmigiano",
+          "price": "$15.95",
+          "desc": "Breaded, fried and baked in a tomato sauce, with mozzarella and imported parmigiano cheese.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Chicken Francese",
+          "price": "$15.95",
+          "desc": "Dipped in egg and sautéed with butter, white wine and lemon.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Chicken Cacciatore",
+          "price": "$15.95",
+          "desc": "Stewed in onions, peppers, mushrooms, tomatoes and olives and imported parmigiano cheese.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Veal Parmigiano",
+          "price": "$15.95",
+          "desc": "Breaded, fried and baked in a tomato sauce with mozzarella.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Veal Picatta",
+          "price": "$15.95",
+          "desc": "Served with spinach and vegetable.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Veal Marsala",
+          "price": "$15.95",
+          "desc": "Sautéed with mixed mushrooms in a marsala wine demi-glace.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Tilapia",
+          "price": "$19.95",
+          "desc": "(Bronzed or Blackened) served with a vegetable.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Salmon Fiorenza",
+          "price": "$20.95",
+          "desc": "Grilled and served over spinach, roasted mushrooms, lemon and white wine sauce.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Shrimp",
+          "price": "$20.95",
+          "desc": "(Marinara or Fra Diavolo) mild or spicy marinara.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Lasagna con Carne or alla Primavera",
+          "price": "$15.95",
+          "desc": "Homemade meat lasagna with ricotta & mozzarella cheese.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Eggplant Rollantine",
+          "price": "$15.95",
+          "desc": "Egg dipped & sautéed, filled with ricotta, mozzarella & parmigiano.",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Baked Ziti",
+          "price": "$15.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Manicotti",
+          "price": "$15.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Baked Ravioli",
+          "price": "$15.95",
+          "desc": "",
+          "photo": null
+        },
+        {
+          "t": "item",
+          "name": "Eggplant Parmigiana",
+          "price": "$15.95",
+          "desc": "With pasta.",
+          "photo": null
+        }
+      ],
+      "id": "piatti-casarecci"
+    }
+  ]
+}

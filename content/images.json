@@ -1,0 +1,947 @@
+{
+ "table": {
+  "w": 2560,
+  "h": 1921,
+  "widths": [
+   480,
+   800,
+   1200,
+   1800,
+   2400
+  ],
+  "alt": "A table of La Strada dishes seen from above: pasta, mussels and clams, chicken parmigiana, sandwiches and fried calamari",
+  "color": "#d8d8d8",
+  "cats": null,
+  "post": null
+ },
+ "table-tall": {
+  "w": 1729,
+  "h": 1921,
+  "widths": [
+   480,
+   800,
+   1200,
+   1400
+  ],
+  "alt": "A table of La Strada dishes seen from above",
+  "color": "#d8d8d8",
+  "cats": null,
+  "post": null
+ },
+ "calamari": {
+  "w": 2560,
+  "h": 1921,
+  "widths": [
+   480,
+   800,
+   1200,
+   1800,
+   2400
+  ],
+  "alt": "Fried calamari with a cup of marinara sauce",
+  "color": "#d8d8d8",
+  "cats": "food",
+  "post": null
+ },
+ "rice-balls": {
+  "w": 2560,
+  "h": 1921,
+  "widths": [
+   480,
+   800,
+   1200,
+   1800,
+   2400
+  ],
+  "alt": "Golden rice balls with marinara sauce over greens",
+  "color": "#d8d8d8",
+  "cats": "food",
+  "post": null
+ },
+ "antipasti": {
+  "w": 2560,
+  "h": 1921,
+  "widths": [
+   480,
+   800,
+   1200,
+   1800,
+   2400
+  ],
+  "alt": "Antipasti La Strada: cured meats, cheeses and vegetables",
+  "color": "#c8c8c8",
+  "cats": "food",
+  "post": null
+ },
+ "bruschetta": {
+  "w": 2560,
+  "h": 1921,
+  "widths": [
+   480,
+   800,
+   1200,
+   1800,
+   2400
+  ],
+  "alt": "Tomato bruschetta topped with fresh basil",
+  "color": "#d8d8d8",
+  "cats": "food",
+  "post": null
+ },
+ "lexy": {
+  "w": 2560,
+  "h": 1921,
+  "widths": [
+   480,
+   800,
+   1200,
+   1800,
+   2400
+  ],
+  "alt": "Lexy salad with oranges, strawberries and goat cheese",
+  "color": "#d8d8d8",
+  "cats": "food",
+  "post": null
+ },
+ "carrozza": {
+  "w": 2560,
+  "h": 1921,
+  "widths": [
+   480,
+   800,
+   1200,
+   1800,
+   2400
+  ],
+  "alt": "Mozzarella en carrozza with marinara sauce",
+  "color": "#e8e8e8",
+  "cats": "food",
+  "post": null
+ },
+ "calabrese": {
+  "w": 2560,
+  "h": 1921,
+  "widths": [
+   480,
+   800,
+   1200,
+   1800,
+   2400
+  ],
+  "alt": "Mozzarella Calabrese: fresh mozzarella, tomato, prosciutto and basil",
+  "color": "#d8d8d8",
+  "cats": "food",
+  "post": null
+ },
+ "caesar": {
+  "w": 2560,
+  "h": 1921,
+  "widths": [
+   480,
+   800,
+   1200,
+   1800,
+   2400
+  ],
+  "alt": "Caesar salad with croutons",
+  "color": "#d8d8d8",
+  "cats": "food",
+  "post": null
+ },
+ "garden": {
+  "w": 2560,
+  "h": 1921,
+  "widths": [
+   480,
+   800,
+   1200,
+   1800,
+   2400
+  ],
+  "alt": "Garden salad with roasted peppers, tomatoes and olives",
+  "color": "#d8d8d8",
+  "cats": "food",
+  "post": null
+ },
+ "chef": {
+  "w": 2560,
+  "h": 1921,
+  "widths": [
+   480,
+   800,
+   1200,
+   1800,
+   2400
+  ],
+  "alt": "Chef salad with egg, ham, cheese and vegetables",
+  "color": "#c8c8c8",
+  "cats": "food",
+  "post": null
+ },
+ "portobello": {
+  "w": 2560,
+  "h": 1921,
+  "widths": [
+   480,
+   800,
+   1200,
+   1800,
+   2400
+  ],
+  "alt": "Sliced grilled portobello mushrooms in a cream sauce",
+  "color": "#d8d8d8",
+  "cats": "food",
+  "post": null
+ },
+ "sticks": {
+  "w": 2560,
+  "h": 1921,
+  "widths": [
+   480,
+   800,
+   1200,
+   1800,
+   2400
+  ],
+  "alt": "Mozzarella sticks with marinara sauce",
+  "color": "#e8e8e8",
+  "cats": "food",
+  "post": null
+ },
+ "salmon": {
+  "w": 2048,
+  "h": 1774,
+  "widths": [
+   480,
+   800,
+   1200,
+   1800,
+   2048
+  ],
+  "alt": "Salmon Fiorenza with mushroom sauce, mashed potatoes and vegetables",
+  "color": "#e8d8c8",
+  "cats": "food",
+  "post": null
+ },
+ "veal": {
+  "w": 1441,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200,
+   1441
+  ],
+  "alt": "Veal Affumicato Madeira with mashed potatoes and vegetables",
+  "color": "#f8f8f8",
+  "cats": "food",
+  "post": null
+ },
+ "vongole": {
+  "w": 1584,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200,
+   1584
+  ],
+  "alt": "Zuppa di vongole: clams in broth with basil",
+  "color": "#f8f8f8",
+  "cats": "food",
+  "post": null
+ },
+ "lexy-bowl": {
+  "w": 1600,
+  "h": 1580,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Lexy salad with dressing on the side",
+  "color": "#f8f8f8",
+  "cats": "food",
+  "post": null
+ },
+ "antipasti-bowl": {
+  "w": 1516,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200,
+   1516
+  ],
+  "alt": "Antipasti La Strada with dressing on the side",
+  "color": "#f8f8f8",
+  "cats": "food",
+  "post": null
+ },
+ "mozzarella": {
+  "w": 1464,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200,
+   1464
+  ],
+  "alt": "Fresh mozzarella and tomato with basil and olives",
+  "color": "#e8d8c8",
+  "cats": "food",
+  "post": null
+ },
+ "linguine-verdura": {
+  "w": 1424,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200,
+   1424
+  ],
+  "alt": "Whole wheat linguine with vegetables",
+  "color": "#f8f8f8",
+  "cats": "food",
+  "post": null
+ },
+ "linguine-shrimp": {
+  "w": 900,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   900
+  ],
+  "alt": "Linguine with shrimp in tomato sauce",
+  "color": "#e8d8c8",
+  "cats": "food",
+  "post": null
+ },
+ "tortellini": {
+  "w": 675,
+  "h": 900,
+  "widths": [
+   480,
+   675
+  ],
+  "alt": "Tortellini in cream sauce topped with mozzarella and basil",
+  "color": "#383838",
+  "cats": "food",
+  "post": null
+ },
+ "entree": {
+  "w": 900,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   900
+  ],
+  "alt": "A plated entrée with artichokes, spinach, mashed potatoes and vegetables",
+  "color": "#c8b8a8",
+  "cats": "food",
+  "post": null
+ },
+ "risotto": {
+  "w": 900,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   900
+  ],
+  "alt": "Shrimp over creamy risotto",
+  "color": "#e8d8c8",
+  "cats": "food",
+  "post": null
+ },
+ "mussels": {
+  "w": 774,
+  "h": 774,
+  "widths": [
+   480,
+   774
+  ],
+  "alt": "Mussels and clams in red sauce with lemon",
+  "color": "#f8f8f8",
+  "cats": "food",
+  "post": null
+ },
+ "ravioli": {
+  "w": 900,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   900
+  ],
+  "alt": "Heart-shaped red ravioli in a pink sauce",
+  "color": "#d8c8b8",
+  "cats": "food",
+  "post": null
+ },
+ "salmon-salad": {
+  "w": 665,
+  "h": 827,
+  "widths": [
+   480,
+   665
+  ],
+  "alt": "Grilled salmon over a salad with almonds",
+  "color": "#e8e8e8",
+  "cats": "food",
+  "post": null
+ },
+ "cheesecake": {
+  "w": 900,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   900
+  ],
+  "alt": "A slice of cheesecake with chocolate sauce and cream",
+  "color": "#180808",
+  "cats": "food",
+  "post": null
+ },
+ "pie": {
+  "w": 1920,
+  "h": 2560,
+  "widths": [
+   480,
+   800,
+   1200,
+   1800
+  ],
+  "alt": "A round pizza with fresh mozzarella and basil on a wooden table",
+  "color": "#080808",
+  "cats": "pizza",
+  "post": null
+ },
+ "counter": {
+  "w": 1920,
+  "h": 728,
+  "widths": [
+   480,
+   800,
+   1200,
+   1800
+  ],
+  "alt": "The pizza counter filled with many different pies",
+  "color": "#080808",
+  "cats": "pizza",
+  "post": null
+ },
+ "broadway": {
+  "w": 833,
+  "h": 830,
+  "widths": [
+   480,
+   800
+  ],
+  "alt": "Broadway pizza: a square pie with mozzarella, tomato and basil",
+  "color": "#181808",
+  "cats": "pizza",
+  "post": null
+ },
+ "caribbean": {
+  "w": 833,
+  "h": 838,
+  "widths": [
+   480,
+   800
+  ],
+  "alt": "Caribbean pizza with chicken and avocado",
+  "color": "#383848",
+  "cats": "pizza",
+  "post": null
+ },
+ "ranch": {
+  "w": 828,
+  "h": 627,
+  "widths": [
+   480,
+   800
+  ],
+  "alt": "A pizza with a hot dog crust and ranch drizzle",
+  "color": "#782808",
+  "cats": "pizza",
+  "post": null
+ },
+ "knots": {
+  "w": 665,
+  "h": 834,
+  "widths": [
+   480,
+   665
+  ],
+  "alt": "Garlic knots beside a tray of pasta",
+  "color": "#b84808",
+  "cats": "pizza",
+  "post": null
+ },
+ "white-pie": {
+  "w": 900,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   900
+  ],
+  "alt": "A white pizza on a metal tray",
+  "color": "#c8c8c8",
+  "cats": "pizza",
+  "post": null
+ },
+ "square-pie": {
+  "w": 900,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   900
+  ],
+  "alt": "A square pizza with mozzarella and basil",
+  "color": "#181818",
+  "cats": "pizza",
+  "post": null
+ },
+ "heart-pie": {
+  "w": 900,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   900
+  ],
+  "alt": "A heart-shaped dessert pizza with chocolate and fruit",
+  "color": "#886848",
+  "cats": "pizza",
+  "post": null
+ },
+ "room-windows": {
+  "w": 1581,
+  "h": 1585,
+  "widths": [
+   480,
+   800,
+   1200,
+   1581
+  ],
+  "alt": "Dining room with a round wooden table and arched brick windows",
+  "color": "#f8f8f8",
+  "cats": "rooms",
+  "post": null
+ },
+ "room-long": {
+  "w": 1920,
+  "h": 813,
+  "widths": [
+   480,
+   800,
+   1200,
+   1800
+  ],
+  "alt": "The long dining room with brick walls and arched windows",
+  "color": "#080808",
+  "cats": "rooms",
+  "post": null
+ },
+ "room-back": {
+  "w": 1920,
+  "h": 693,
+  "widths": [
+   480,
+   800,
+   1200,
+   1800
+  ],
+  "alt": "Dining room tables set for service",
+  "color": "#080808",
+  "cats": "rooms",
+  "post": null
+ },
+ "patio": {
+  "w": 640,
+  "h": 800,
+  "widths": [
+   480,
+   640
+  ],
+  "alt": "Outdoor seating under a lantern-lit arched walkway",
+  "color": "#382828",
+  "cats": "rooms",
+  "post": null
+ },
+ "storefront": {
+  "w": 640,
+  "h": 640,
+  "widths": [
+   480,
+   640
+  ],
+  "alt": "The La Strada storefront at night with its red neon sign",
+  "color": "#282828",
+  "cats": "rooms",
+  "post": null
+ },
+ "trays": {
+  "w": 830,
+  "h": 622,
+  "widths": [
+   480,
+   800
+  ],
+  "alt": "Three catering trays garnished with lemon slices",
+  "color": "#685848",
+  "cats": "catering",
+  "post": null
+ },
+ "tray-chicken": {
+  "w": 823,
+  "h": 624,
+  "widths": [
+   480,
+   800
+  ],
+  "alt": "A catering tray of grilled chicken with mango salsa and avocado",
+  "color": "#181828",
+  "cats": "catering",
+  "post": null
+ },
+ "tray-mango": {
+  "w": 825,
+  "h": 625,
+  "widths": [
+   480,
+   800
+  ],
+  "alt": "A tray of blackened chicken topped with mango salsa",
+  "color": "#585848",
+  "cats": "catering",
+  "post": null
+ },
+ "lunch-boxes": {
+  "w": 660,
+  "h": 495,
+  "widths": [
+   480,
+   660
+  ],
+  "alt": "Boxed lunches ready to go",
+  "color": "#a89888",
+  "cats": "catering",
+  "post": null
+ },
+ "ig-fettuccine": {
+  "w": 640,
+  "h": 640,
+  "widths": [
+   480,
+   640
+  ],
+  "alt": "Green fettuccine in a tomato cream sauce with basil",
+  "color": "#d8c8a8",
+  "cats": null,
+  "post": "C-GwRY-RBBH"
+ },
+ "ig-pesce": {
+  "w": 640,
+  "h": 640,
+  "widths": [
+   480,
+   640
+  ],
+  "alt": "Zuppa di pesce with mussels, clams, shrimp and calamari",
+  "color": "#e8e8e8",
+  "cats": null,
+  "post": "C-MFrrxxMlN"
+ },
+ "ig-patio": {
+  "w": 640,
+  "h": 800,
+  "widths": [
+   480,
+   640
+  ],
+  "alt": "Outdoor seating under a lantern-lit arched walkway",
+  "color": "#382828",
+  "cats": null,
+  "post": "C-oeImnxYeY"
+ },
+ "ig-storefront": {
+  "w": 640,
+  "h": 640,
+  "widths": [
+   480,
+   640
+  ],
+  "alt": "The La Strada storefront at night",
+  "color": "#282828",
+  "cats": null,
+  "post": "C-oeO8jxPu8"
+ },
+ "ig-fish": {
+  "w": 640,
+  "h": 640,
+  "widths": [
+   480,
+   640
+  ],
+  "alt": "Fish with roasted potatoes, artichokes and lemon",
+  "color": "#e8d8b8",
+  "cats": null,
+  "post": "C-oeuROxdPH"
+ },
+ "ig-square": {
+  "w": 640,
+  "h": 640,
+  "widths": [
+   480,
+   640
+  ],
+  "alt": "A square pizza with ricotta, pepperoni and jalapeño",
+  "color": "#483838",
+  "cats": null,
+  "post": "C-smWJuOQ4X"
+ },
+ "ig-table": {
+  "w": 640,
+  "h": 480,
+  "widths": [
+   480,
+   640
+  ],
+  "alt": "A table covered in La Strada dishes",
+  "color": "#080808",
+  "cats": null,
+  "post": "DBZl0yUxirG"
+ },
+ "ig-halloween": {
+  "w": 640,
+  "h": 800,
+  "widths": [
+   480,
+   640
+  ],
+  "alt": "La Strada staff in Halloween costumes",
+  "color": "#988878",
+  "cats": null,
+  "post": "DBz0q8dxuiD"
+ },
+ "ig-team": {
+  "w": 640,
+  "h": 764,
+  "widths": [
+   480,
+   640
+  ],
+  "alt": "The La Strada team dressed up for Halloween",
+  "color": "#080808",
+  "cats": null,
+  "post": "DBz3JTWRw-c"
+ },
+ "r-calamari": {
+  "w": 1856,
+  "h": 1856,
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "alt": "A plate of fried calamari",
+  "color": "#d8d8d8",
+  "cats": null,
+  "post": null
+ },
+ "r-rice-balls": {
+  "w": 1806,
+  "h": 1806,
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "alt": "A plate of rice balls with marinara",
+  "color": "#d8d8d8",
+  "cats": null,
+  "post": null
+ },
+ "r-lexy": {
+  "w": 1894,
+  "h": 1894,
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "alt": "A Lexy salad",
+  "color": "#d8d8d8",
+  "cats": null,
+  "post": null
+ },
+ "r-vongole": {
+  "w": 1584,
+  "h": 1584,
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "alt": "A bowl of zuppa di vongole",
+  "color": "#f8f8f8",
+  "cats": null,
+  "post": null
+ },
+ "r-salmon": {
+  "w": 1774,
+  "h": 1774,
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "alt": "A plate of salmon Fiorenza",
+  "color": "#e8d8c8",
+  "cats": null,
+  "post": null
+ },
+ "r-veal": {
+  "w": 1441,
+  "h": 1441,
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "alt": "A plate of veal Affumicato Madeira",
+  "color": "#f8f8f8",
+  "cats": null,
+  "post": null
+ },
+ "r-pie": {
+  "w": 1890,
+  "h": 1890,
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "alt": "A La Strada pizza",
+  "color": "#080808",
+  "cats": null,
+  "post": null
+ },
+ "r-calabrese": {
+  "w": 1856,
+  "h": 1856,
+  "widths": [
+   480,
+   800
+  ],
+  "alt": "Mozzarella Calabrese",
+  "color": "#d8d8d8",
+  "cats": null,
+  "post": null
+ },
+ "r-antipasti": {
+  "w": 1856,
+  "h": 1856,
+  "widths": [
+   480,
+   800
+  ],
+  "alt": "Antipasti La Strada",
+  "color": "#c8c8c8",
+  "cats": null,
+  "post": null
+ },
+ "r-caesar": {
+  "w": 1856,
+  "h": 1856,
+  "widths": [
+   480,
+   800
+  ],
+  "alt": "Caesar salad",
+  "color": "#d8d8d8",
+  "cats": null,
+  "post": null
+ },
+ "r-garden": {
+  "w": 1856,
+  "h": 1856,
+  "widths": [
+   480,
+   800
+  ],
+  "alt": "Garden salad",
+  "color": "#d8d8d8",
+  "cats": null,
+  "post": null
+ },
+ "r-carrozza": {
+  "w": 1856,
+  "h": 1856,
+  "widths": [
+   480,
+   800
+  ],
+  "alt": "Mozzarella en carrozza",
+  "color": "#e8e8e8",
+  "cats": null,
+  "post": null
+ },
+ "r-portobello": {
+  "w": 1856,
+  "h": 1856,
+  "widths": [
+   480,
+   800
+  ],
+  "alt": "Grilled portobello mushrooms",
+  "color": "#d8d8d8",
+  "cats": null,
+  "post": null
+ },
+ "r-mozzarella": {
+  "w": 1464,
+  "h": 1464,
+  "widths": [
+   480,
+   800
+  ],
+  "alt": "Fresh mozzarella and tomato",
+  "color": "#e8d8c8",
+  "cats": null,
+  "post": null
+ },
+ "r-antipasti-bowl": {
+  "w": 1516,
+  "h": 1516,
+  "widths": [
+   480,
+   800
+  ],
+  "alt": "Antipasti La Strada",
+  "color": "#f8f8f8",
+  "cats": null,
+  "post": null
+ },
+ "r-linguine": {
+  "w": 1424,
+  "h": 1424,
+  "widths": [
+   480,
+   800
+  ],
+  "alt": "Whole wheat linguine",
+  "color": "#f8f8f8",
+  "cats": null,
+  "post": null
+ }
+}

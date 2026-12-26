@@ -1,0 +1,6 @@
+node_modules/
+.taste-skill/
+.DS_Store
+
+# built site
+dist/
